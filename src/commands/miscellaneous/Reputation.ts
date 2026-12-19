@@ -296,7 +296,7 @@ export default class ReputationCommand extends BaseCommand {
 							...(topUsers.length
 								? topUsers.map(
 										({ _id, rep }, index) =>
-											`${index + 1}. <@${_id}>: ${rep.toLocaleString("en-US")}`,
+											`${index + 1}. <@${_id}> : ${rep.toLocaleString("en-US")}`,
 									)
 								: ["No user data yet."]),
 						].join("\n"),
