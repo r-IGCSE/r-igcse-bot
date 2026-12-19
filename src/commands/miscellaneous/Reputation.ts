@@ -155,7 +155,7 @@ export default class ReputationCommand extends BaseCommand {
 
 				// check if channel is specified
 				if (channel) {
-					embedDescription = `### :star: Reputation Statistics\n <@${user.id}> (\`${user.username}\`) has **${allTimeInChannel.toLocaleString("en-US")}** reputation in <#${channel.id}>.`
+					embedDescription = `### :star: Reputation Statistics\n <@${user.id}> has **${allTimeInChannel.toLocaleString("en-US")}** reputation in <#${channel.id}>.`
 				} else {
 					embedDescription = [
 							`### :star: Reputation Statistics\n <@${user.id}> has **${allTime.toLocaleString("en-US")}** reputation.\n-# Ranked **#${leaderboardRank.toLocaleString("en-US")}**/${interaction.guild.memberCount.toLocaleString("en-US")} on the leaderboard.\n### :clipboard: **Top Channels**`,
@@ -296,7 +296,7 @@ export default class ReputationCommand extends BaseCommand {
 							...(topUsers.length
 								? topUsers.map(
 										({ _id, rep }, index) =>
-											`${index + 1}. <@${_id}>: ${rep.toLocaleString("en-US")}`,
+											`${index + 1}. <@${_id}> : ${rep.toLocaleString("en-US")}`,
 									)
 								: ["No user data yet."]),
 						].join("\n"),
